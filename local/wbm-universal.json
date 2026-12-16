@@ -1,0 +1,842 @@
+{
+  "320800": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "Deal 12 bonus Qi damage when successfully breaking a target's defense with a Defense Break Skill. Cooldown: 5s",
+    "translations": {
+      "de": "Fügt 12 Bonus-Qi-Schaden zu, wenn die Verteidigung eines Ziels erfolgreich mit einer Verteidigungsdurchbruchsfertigkeit durchbrochen wird. Abklingzeit: 5 s",
+      "en": "Deal 12 bonus Qi damage when successfully breaking a target's defense with a Defense Break Skill. Cooldown: 5s",
+      "es": "Inflige 12 de daño de Qi adicional al romper con éxito la defensa de un objetivo con una Habilidad de Romper Defensa. Tiempo de reutilización: 5 s.",
+      "fr": "Inflige 12 Dégâts de Qi bonus lors de la rupture réussie de la défense d'une cible avec une Compétence de rupture de défense. Temps de recharge : 5 s",
+      "ja": "防護貫通技で対象の防御状態を解除すると、追加で真気ダメージ12ポイントを付与、発動間隔5秒間",
+      "ko": "방어 관통 스킬로 목표의 방어 상태를 성공적으로 파괴하면 추가로 12pt의 진기 피해를 입힌다. 발동 간격 5초.",
+      "pt": "Causa 12 de Dano de Qi bônus ao quebrar com sucesso a defesa de um alvo com uma Habilidade de Quebra de Defesa. Tempo de Recarga: 5s",
+      "ru": "Наносит 12 ед. бонусного урона Ци при успешном прорыве защиты цели с помощью навыка прорыва защиты. Время восстановления: 5 с.",
+      "th": "เมื่อใช้ทักษะทะลุการป้องกันทำลายสถานะป้องกันของเป้าหมายสำเร็จ จะสร้างความเสียหายพลังลมปราณเพิ่มเติม12จุด ช่วงเวลากระตุ้น5วินาที",
+      "vi": "Khi dùng Kỹ năng phá phòng phá vỡ thành công Trạng thái phòng thủ của mục tiêu, gây thêm 12 điểm Sát thương Chân khí, thời gian kích hoạt cách nhau 5 giây.",
+      "zh-Hans": "使用破防技成功破除目标防御状态时，额外造成12点真气伤害，触发间隔5秒。",
+      "zh-Hant": "使用破防技成功破除目標防禦狀態時，額外造成12點真氣傷害，觸發間隔5秒。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160001,
+    "reference": "10080848759668692995"
+  },
+  "320801": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "Increase the target's damage taken by 10% over the next 3 seconds after successfully breaking a target's defense with a Defense Break Skill.",
+    "translations": {
+      "de": "Erhöht den erlittenen Schaden des Ziels in den nächsten 3 Sekunden um 10 %, nachdem die Verteidigung eines Ziels erfolgreich mit einer Verteidigungsdurchbruchsfertigkeit durchbrochen wurde.",
+      "en": "Increase the target's damage taken by 10% over the next 3 seconds after successfully breaking a target's defense with a Defense Break Skill.",
+      "es": "Aumenta el daño recibido del objetivo en un 10% durante los próximos 3 segundos después de romper con éxito la defensa de un objetivo con una Habilidad de Romper Defensa.",
+      "fr": "Augmente les dégâts subis par la cible de 10 % pendant les 3 prochaines secondes après avoir réussi à briser la défense d'une cible avec une Compétence de rupture de défense.",
+      "ja": "防御破壊技で敵の防御を破ると、次の3秒内に対象の被ダメージ+120%。",
+      "ko": "방어 관통 스킬로 대상의 방어 상태를 성공적으로 해제할 경우, 다음 3초 동안 목표가 받는 피해가 10% 증가한다.",
+      "pt": "Aumenta o dano recebido pelo alvo em 10% pelos próximos 3 segundos após quebrar a defesa de um alvo com sucesso usando uma Habilidade de Quebra de Defesa.",
+      "ru": "Увеличивает получаемый целью урон на 10% в течение следующих 3 сек. после успешного прорыва защиты цели с помощью навыка прорыва защиты.",
+      "th": "เมื่อใช้ทักษะทะลุการป้องกันทำลายสถานะป้องกันของเป้าหมายสำเร็จ จะทำให้เป้าหมายได้รับความเสียหายเพิ่มขึ้น10% เป็นเวลา3วินาที",
+      "vi": "Khi dùng Kỹ năng phá phòng phá vỡ thành công Trạng thái phòng thủ của mục tiêu, khiến mục tiêu trong 3 giây tiếp theo chịu sát thương tăng 10%.",
+      "zh-Hans": "使用破防技成功破除目标防御状态时，使目标接下来3秒内受到伤害增加10%。",
+      "zh-Hant": "使用破防技成功破除目標防禦狀態時，使目標接下來3秒內受到傷害增加10%。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160002,
+    "reference": "11399521703676935345"
+  },
+  "320802": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "Gain Tenacity for 1.5 seconds after damaging a target with a Counterattack Skill.",
+    "translations": {
+      "de": "Gewährt für 1.5 Sekunden Zähigkeit, nachdem einem Ziel mit einer Gegenangriffsfertigkeit Schaden zugefügt wurde.",
+      "en": "Gain Tenacity for 1.5 seconds after damaging a target with a Counterattack Skill.",
+      "es": "Obtén Tenacidad durante 1.5 segundos después de infligir daño a un objetivo con una Maestría de Contraataque.",
+      "fr": "Confère Ténacité pendant 1.5 secondes après avoir infligé des dégâts à une cible avec une Compétence de contre-attaque.",
+      "ja": "反撃技防御で対象にダメージを与えると、1.5秒間は自身に強靭効果を付与",
+      "ko": "방어 반격 스킬 명중으로 목표에게 피해를 입힐 때, 자신에게 1.5초 동안 강인 효과를 부여한다.",
+      "pt": "Ganha Tenacidade por 1.5 segundos após causar dano a um alvo com uma Maestria de Contra-ataque.",
+      "ru": "Дает стойкость на 1.5 сек. после нанесения урона цели навыком контратаки.",
+      "th": "เมื่อใช้ทักษะป้องกันพร้อมโจมตีสวนกลับสร้างความเสียหายแก่เป้าหมายสำเร็จ ตนเองจะได้รับผลลัพธ์ความแข็งแกร่งเป็นเวลา1.5วินาที",
+      "vi": "Khi dùng Kỹ năng Phản công phòng thủ gây sát thương thành công lên mục tiêu, bản thân nhận được 1.5 giây Hiệu quả Kiên cường.",
+      "zh-Hans": "使用防御反击技成功对目标造成伤害时，使自身获得1.5秒强韧效果。",
+      "zh-Hant": "使用防禦反擊技成功對目標造成傷害時，使自身獲得1.5秒強韌效果。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160003,
+    "reference": "5604709915867078773"
+  },
+  "320803": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "When a Defense Counter Skill hits a non-defending unit, dealing direct damage to that target while they are under Stagger or Crowd Control effects within the next 6 seconds deals an additional 4 Qi Damage. Triggers up to 4 times.",
+    "translations": {
+      "de": "Wenn eine Abwehrkonter-Fertigkeit eine nicht verteidigende Einheit trifft, verursacht das Zufügen von direktem Schaden an diesem Ziel, während es in den nächsten 6 Sekunden unter Taumeln- oder Menge-Kontrolle-Effekten steht, zusätzlich 4 Qi-Schaden. Wird bis zu 4-mal ausgelöst.",
+      "en": "When a Defense Counter Skill hits a non-defending unit, dealing direct damage to that target while they are under Stagger or Crowd Control effects within the next 6 seconds deals an additional 4 Qi Damage. Triggers up to 4 times.",
+      "es": "Cuando una Maestría de Contraataque Defensivo golpea a una unidad que no se está defendiendo, infligir daño directo a ese objetivo mientras está bajo los efectos de Tambaleo o Control de Multitud en los próximos 6 segundos inflige 4 de Daño de Qi adicional. Se activa hasta 4 veces.",
+      "fr": "Lorsqu'une Compétence de contre défensif touche une unité qui ne se défend pas, infliger des dégâts directs à cette cible alors qu'elle est sous l'effet de Déséquilibre ou de Contrôle de Foule dans les 6 prochaines secondes inflige 4 Dégâts de Qi supplémentaires. Se déclenche jusqu'à 4 fois.",
+      "ja": "防御反撃技が防御状態でない対象に命中した場合、以降6秒間、自身が被撃または束縛状態にあるその対象に直接ダメージを与えると、追加で真気ダメージを4与える。最大4回まで発動可能。",
+      "ko": "방어 반격 스킬로 방어 상태가 아닌 적을 명중 시, 6초 동안 피격 또는 제어 상태인 해당 목표에게 직접 피해를 가할 때 진기 피해 4pt를 추가로 입힌다. 최대 4회 발동한다.",
+      "pt": "Quando uma Maestria de Contra-ataque Defensivo atinge uma unidade que não está defendendo, causar dano direto a esse alvo enquanto ele estiver sob os efeitos de Cambaleante ou Controle de Multidão nos próximos 6 segundos causa 4 de Dano de Qi adicional. Pode ser ativado até 4 vezes.",
+      "ru": "Когда навык контрудара при защите поражает незащищающуюся единицу, нанесение прямого урона этой цели, пока она находится под эффектами оглушения или контроля толпы в течение следующих 6 сек., наносит дополнительно 4 ед. урона Ци. Срабатывает до 4 раз.",
+      "th": "เมื่อใช้ทักษะป้องกันพร้อมโจมตีสวนกลับโจมตีหน่วยที่ไม่อยู่ในสถานะป้องกันอย่างแม่นยำ ภายใน6วินาที ตนเองจะสร้างความเสียหายพลังลมปราณเพิ่มเติม4จุด เมื่อสร้างความเสียหายโดยตรงแก่เป้าหมายที่ถูกโจมตีหรือติดสถานะควบคุม กระตุ้นได้สูงสุด4ครั้ง",
+      "vi": "Khi dùng Kỹ năng Phản công phòng thủ đánh trúng đơn vị không ở Trạng thái phòng thủ, trong 6 giây bản thân gây Sát thương trực tiếp lên mục tiêu đang chịu trạng thái bị tấn công hoặc chịu trạng thái kiểm soát sẽ gây thêm 4 điểm Sát thương Chân khí, tối đa kích hoạt 4 lần.",
+      "zh-Hans": "使用防御反击技命中未处于防御状态的单位时，自身6秒内对处于受击或受控制状态的该目标造成直接伤害时额外造成4点真气伤害，最多可触发4次。",
+      "zh-Hant": "使用防禦反擊技命中未處於防禦狀態的單位時，自身6秒內對處於受擊或受控制狀態的該目標造成直接傷害時額外造成4點真氣傷害，最多可觸發4次。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160004,
+    "reference": "17314024512481652729"
+  },
+  "320804": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "Casting an Execution Skill restores 50 Endurance.",
+    "translations": {
+      "de": "Das Zauberwirken einer Ausführungsfertigkeit stellt 50 Ausdauer wieder her.",
+      "en": "Casting an Execution Skill restores 50 Endurance.",
+      "es": "Lanzar una Habilidad de Ejecución restaura 50 de Resistencia.",
+      "fr": "L'incantation d'une Compétence d'Exécution restaure 50 Endurance.",
+      "ja": "とどめ技使用後、持久力を50回復。",
+      "ko": "처형 스킬 시전 후 자신의 인내력 50pt를 회복한다.",
+      "pt": "A Conjuração de uma Habilidade de Execução restaura 50 de Resistência.",
+      "ru": "Применение исполняющего навыка восстанавливает 50 ед. выносливости.",
+      "th": "หลังจากใช้ทักษะสังหาร จะฟื้นฟูความทนทานของตนเอง50จุด",
+      "vi": "Sau khi dùng Kỹ năng xử quyết, bản thân có thể phục hồi 50 điểm Sức bền.",
+      "zh-Hans": "使用处决技后可使自身恢复50点耐力。",
+      "zh-Hant": "使用處決技後可使自身恢復50點耐力。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160005,
+    "reference": "5948070867494257612"
+  },
+  "320805": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "Casting an Execution Skill restores 20 Vitality. For the next 8s, healing also restores 2 Vitality, up to 5 times.",
+    "translations": {
+      "de": "Das Zauberwirken einer Ausführungsfertigkeit stellt 20 Vitalität wieder her. In den nächsten 8 s stellt Heilung ebenfalls 2 Vitalität wieder her, bis zu 5-mal.",
+      "en": "Casting an Execution Skill restores 20 Vitality. For the next 8s, healing also restores 2 Vitality, up to 5 times.",
+      "es": "Lanzar una Habilidad de Ejecución restaura 20 de Vitalidad. Durante los próximos 8 s, la curación también restaura 2 de Vitalidad, hasta 5 veces.",
+      "fr": "L'incantation d'une Compétence d'Exécution restaure 20 Vitalité. Pendant les 8 prochaines secondes, le soin restaure également 2 Vitalité, jusqu'à 5 fois.",
+      "ja": "とどめ技を使用すると、自身の精気を20回復する。以降8秒間、回復効果を与えた際、追加で精気を2回復する。最大5回まで発動可能。",
+      "ko": "처형 스킬 사용하면 원기 20pt를 회복한다. 이후 8초 동안 치유를 가할 때마다 자신이 원기 2pt를 추가로 회복한다. 최대 5회 발동한다.",
+      "pt": "A Conjuração de uma Habilidade de Execução restaura 20 de Vitalidade. Pelos próximos 8s, a cura também restaura 2 de Vitalidade, até 5 vezes.",
+      "ru": "Применение исполняющего навыка восстанавливает 20 ед. жизненной силы. В течение следующих 8 сек. исцеление также восстанавливает 2 ед. жизненной силы, до 5 раз.",
+      "th": "หลังจากใช้ทักษะสังหารแล้ว จะฟื้นฟูพลังวิญญาณให้ตนเอง 20 จุด และทำให้การรักษาที่ตนเองสร้างขึ้นภายใน 8 วินาทีถัดไป ฟื้นฟูพลังวิญญาณเพิ่มเติม 2 จุด กระตุ้นได้สูงสุด 5 ครั้ง",
+      "vi": "Sau khi sử dụng Kỹ năng xử quyết có thể giúp bản thân phục hồi 20 điểm Tinh nguyên, đồng thời khiến bản thân trong 8 giây tiếp theo gây trị liệu có thể hồi phục thêm 2 điểm Tinh nguyên, tối đa kích hoạt 5 lần.",
+      "zh-Hans": "使用处决技后可使自身恢复20点精元，并使自身接下来8秒内造成治疗可额外回复2点精元，最多触发5次。",
+      "zh-Hant": "使用處決技後可使自身恢復20點精元，並使自身接下來8秒內造成治療可額外回復2點精元，最多觸發5次。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160006,
+    "reference": "7054943221902745539"
+  },
+  "320806": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "When a Defense Break Skill successfully breaks a target's defense, deals an additional 15 Qi Damage and recovers 10 Qi. Cooldown: 5 seconds.",
+    "translations": {
+      "de": "Wenn eine Verteidigungsdurchbruchsfertigkeit die Verteidigung eines Ziels erfolgreich durchbricht, werden zusätzlich 15 Qi-Schaden verursacht und 10 Qi wiederhergestellt. Abklingzeit: 5 Sekunden.",
+      "en": "When a Defense Break Skill successfully breaks a target's defense, deals an additional 15 Qi Damage and recovers 10 Qi. Cooldown: 5 seconds.",
+      "es": "Cuando una Habilidad de Romper Defensa rompe con éxito la defensa de un objetivo, inflige 15 de Daño de Qi adicional y recupera 10 de Qi. Tiempo de reutilización: 5 segundos.",
+      "fr": "Lorsqu'une Compétence de rupture de défense brise avec succès la défense d'une cible, inflige 15 Dégâts de Qi supplémentaires et restaure 10 Qi. Temps de recharge : 5 secondes.",
+      "ja": "防御破壊技で対象の防御状態を解除した場合、追加で真気ダメージ15を与え、自身の真気を10回復する。発動間隔は5秒。",
+      "ko": "방어 관통 스킬로 목표의 방어 상태를 성공적으로 파괴하면 추가로 15pt의 진기 피해를 주고 진기 10pt를 회복한다. 이 효과는 5초마다 한 번 발동한다.",
+      "pt": "Quando uma Habilidade de Quebra de Defesa quebra a defesa de um alvo com sucesso, causa um Dano de Qi adicional de 15 e recupera 10 de Qi. Tempo de Recarga: 5 segundos.",
+      "ru": "Когда Навык прорыва защиты успешно прорывает защиту цели, наносит дополнительно 15 урона Ци и восстанавливает 10 Ци. Время восстановления: 5 сек.",
+      "th": "เมื่อใช้ทักษะทะลุการป้องกันทำลายสถานะป้องกันของเป้าหมายสำเร็จ จะสร้างความเสียหายพลังลมปราณเพิ่มเติม 15 จุด และฟื้นฟูพลังลมปราณของตนเอง 10 จุด ช่วงเวลากระตุ้น 5 วินาที",
+      "vi": "Khi dùng Kỹ năng phá phòng thành công phá vỡ trạng thái phòng thủ của mục tiêu, gây thêm 15 điểm Sát thương Chân khí, và phục hồi 10 điểm Chân khí cho bản thân, thời gian giãn cách kích hoạt 5 giây.",
+      "zh-Hans": "使用破防技成功破除目标防御状态时，额外造成15点真气伤害，并恢复自身10点真气，触发间隔5秒。",
+      "zh-Hant": "使用破防技成功破除目標防禦狀態時，額外造成15點真氣傷害，並恢復自身10點真氣，觸發間隔5秒。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160007,
+    "reference": "5907619967442702956"
+  },
+  "320807": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "Increase the target's damage taken by 12% over the next 5 seconds after successfully breaking a target's defense with a Defense Break Skill.",
+    "translations": {
+      "de": "Erhöht den erlittenen Schaden des Ziels in den nächsten 5 Sekunden um 12 %, nachdem die Verteidigung eines Ziels erfolgreich mit einer Verteidigungsdurchbruchsfertigkeit durchbrochen wurde.",
+      "en": "Increase the target's damage taken by 12% over the next 5 seconds after successfully breaking a target's defense with a Defense Break Skill.",
+      "es": "Aumenta el daño recibido del objetivo en un 12% durante los siguientes 5 segundos tras romper con éxito la defensa de un objetivo con una Habilidad de Romper Defensa.",
+      "fr": "Augmente les dégâts subis par la cible de 12 % au cours des 5 prochaines secondes après avoir réussi à briser la défense d'une cible avec une Compétence de rupture de défense.",
+      "ja": "防御破壊技で敵の防御を破ると、次の5秒内に対象の被ダメージ+120%。",
+      "ko": "방어 관통 스킬로 대상의 방어 상태를 성공적으로 해제할 경우, 다음 5초 동안 목표가 받는 피해가 12% 증가한다.",
+      "pt": "Aumenta o dano recebido pelo alvo em 12% durante os próximos 5 segundos após quebrar com sucesso a defesa de um alvo com uma Habilidade de Quebra de Defesa.",
+      "ru": "Увеличивает получаемый целью урон на 12% в течение следующих 5 секунд после успешного пробития защиты с помощью Навыка прорыва защиты.",
+      "th": "เมื่อใช้ทักษะทะลุการป้องกันทำลายสถานะป้องกันของเป้าหมายสำเร็จ จะทำให้เป้าหมายได้รับความเสียหายเพิ่มขึ้น 12% ภายใน 5 วินาทีถัดไป",
+      "vi": "Khi dùng Kỹ năng phá phòng thành công phá vỡ trạng thái phòng thủ của mục tiêu, khiến mục tiêu trong 5 giây tiếp theo chịu sát thương tăng 12%.",
+      "zh-Hans": "使用破防技成功破除目标防御状态时，使目标接下来5秒内受到伤害增加12%。",
+      "zh-Hant": "使用破防技成功破除目標防禦狀態時，使目標接下來5秒內受到傷害增加12%。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160008,
+    "reference": "11298239039077771886"
+  },
+  "320808": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "Gain Tenacity for 1.5 seconds and recover 30 Endurance after damaging a target with a Counterattack Skill.",
+    "translations": {
+      "de": "Gewährt 1.5 Sekunden lang Zähigkeit und stellt 30 Ausdauer wieder her, nachdem einem Ziel mit einer Gegenangriffsfertigkeit Schaden zugefügt wurde.",
+      "en": "Gain Tenacity for 1.5 seconds and recover 30 Endurance after damaging a target with a Counterattack Skill.",
+      "es": "Obtén Tenacidad durante 1.5 segundos y recupera 30 de Resistencia tras dañar a un objetivo con una Habilidad de Contraataque.",
+      "fr": "Gagne Ténacité pendant 1.5 secondes et récupère 30 d'Endurance après avoir infligé des dégâts à une cible avec une compétence de Contre-attaque.",
+      "ja": "防御反撃技で対象にダメージを与えると、1.5秒間の強靭効果を得る。気力を30回復。",
+      "ko": "방어 반격 스킬로 목표에게 성공적으로 피해를 입히면, 1.5초의 강인 효과를 획득하고 인내력 30pt을 회복한다.",
+      "pt": "Ganha Tenacidade por 1.5 segundos e recupera 30 de Resistência após causar dano a um alvo com uma Habilidade de Contra-ataque.",
+      "ru": "Получите Стойкость на 1.5 секунд и восстановите 30 ед. Выносливости после нанесения урона цели Навыком контратаки.",
+      "th": "เมื่อใช้ทักษะป้องกันพร้อมโจมตีสวนกลับสำเร็จและสร้างความเสียหายแก่เป้าหมาย จะทำให้ตนเองได้รับผลลัพธ์ความแข็งแกร่งเป็นเวลา 1.5 วินาที และฟื้นฟูความทนทาน 30 จุด",
+      "vi": "Khi dùng Kỹ năng Phản công phòng thủ thành công gây sát thương lên mục tiêu, bản thân nhận được 1.5 giây Hiệu quả Kiên cường và phục hồi 30 điểm Sức bền.",
+      "zh-Hans": "使用防御反击技成功对目标造成伤害时，使自身获得1.5秒强韧效果并恢复30点耐力。",
+      "zh-Hant": "使用防禦反擊技成功對目標造成傷害時，使自身獲得1.5秒強韌效果並恢復30點耐力。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160009,
+    "reference": "14286516799078395454"
+  },
+  "320809": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "When a Defense Counter Skill hits a non-defending unit, recovers 5 Qi. Dealing direct damage to that target while they are under Stagger or Crowd Control effects within the next 6 seconds deals an additional 5 Qi Damage. Triggers up to 4 times.",
+    "translations": {
+      "de": "Wenn eine Abwehrkonterfertigkeit eine nicht verteidigende Einheit trifft, werden 5 Qi wiederhergestellt. Wenn diesem Ziel in den nächsten 6 Sekunden direkter Schaden zugefügt wird, während es unter Taumeln- oder Menge-Kontrolle-Effekten steht, wird zusätzlich 5 Qi-Schaden verursacht. Wird bis zu 4-mal ausgelöst.",
+      "en": "When a Defense Counter Skill hits a non-defending unit, recovers 5 Qi. Dealing direct damage to that target while they are under Stagger or Crowd Control effects within the next 6 seconds deals an additional 5 Qi Damage. Triggers up to 4 times.",
+      "es": "Cuando una Habilidad de Contraataque Defensivo golpea a una unidad que no se está defendiendo, recupera 5 de Qi. Infligir daño directo a ese objetivo mientras está bajo los efectos de Tambaleo o Control de Multitud en los siguientes 6 segundos inflige 5 de Daño de Qi adicional. Se activa hasta 4 veces.",
+      "fr": "Lorsqu'une compétence de Contre défensif touche une unité qui ne se défend pas, récupère 5 de Qi. Infliger des dégâts directs à cette cible alors qu'elle est sous les effets de Déséquilibre ou de Contrôle de Foule dans les 6 prochaines secondes inflige 5 de Dégâts de Qi supplémentaires. Se déclenche jusqu'à 4 fois.",
+      "ja": "防御反撃技が防御状態でない対象に命中すると真気を5回復する。以降6秒間、自身が被撃または束縛状態にあるその対象に直接ダメージを与えると、追加で真気ダメージを5与え、最大4回まで発動可能。",
+      "ko": "방어 반격 스킬로 방어 상태가 아닌 적을 명중 시 진기 5pt를 회복한다. 그 뒤 6초 동안 피격 또는 제어 상태인 해당 목표에게 직접 피해를 입히면 추가로 5pt의 진기 피해를 준다. 최대 4회 발동한다.",
+      "pt": "Quando uma Habilidade de Contra-ataque Defensivo atinge uma unidade que não está se defendendo, recupera 5 de Qi. Causar dano direto a esse alvo enquanto ele estiver sob os efeitos Cambaleante ou de Controle de Multidão nos próximos 6 segundos causa 5 de Dano de Qi adicional. Aciona até 4 vezes.",
+      "ru": "При попадании Навыка контрудара при защите по незащищающейся единице восстанавливает 5 Ци. Нанесение прямого урона этой цели, пока она находится под воздействием эффектов Оглушения или Контроля толпы в течение следующих 6 секунд, наносит дополнительные 5 ед. Урона Ци. Срабатывает до 4 раз.",
+      "th": "เมื่อใช้ทักษะป้องกันพร้อมโจมตีสวนกลับโจมตีโดนหน่วยที่ไม่ได้อยู่ในสถานะป้องกัน จะฟื้นฟูพลังลมปราณ 5 จุด และภายใน 6 วินาที เมื่อสร้างความเสียหายโดยตรงแก่เป้าหมายที่ถูกโจมตีหรือติดสถานะควบคุม จะสร้างความเสียหายพลังลมปราณเพิ่มเติม 5 จุด กระตุ้นได้สูงสุด 4 ครั้ง",
+      "vi": "Khi dùng Kỹ năng Phản công phòng thủ đánh trúng đơn vị không trong Trạng thái phòng thủ, phục hồi 5 điểm Chân khí; và trong 6 giây, khi gây Sát thương trực tiếp lên mục tiêu đang Bị tấn công hoặc Chịu trạng thái kiểm soát, gây thêm 5 điểm Sát thương Chân khí, tối đa kích hoạt 4 lần.",
+      "zh-Hans": "使用防御反击技命中未处于防御状态的单位时恢复5点真气；且自身6秒内对处于受击或受控制状态的该目标造成直接伤害时额外造成5点真气伤害，最多可触发4次。",
+      "zh-Hant": "使用防禦反擊技命中未處於防禦狀態的單位時恢復5點真氣；自身6秒內對處於受擊或受控制狀態的該目標造成直接傷害時額外造成5點真氣傷害，最多可觸發4次。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160010,
+    "reference": "11483124430945157393"
+  },
+  "320810": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "Casting an Execution Skill restores 50 Endurance and grants Tenacity for 3s.",
+    "translations": {
+      "de": "Das Zauberwirken einer Ausführungsfertigkeit stellt 50 Ausdauer wieder her und gewährt 3 s lang Zähigkeit.",
+      "en": "Casting an Execution Skill restores 50 Endurance and grants Tenacity for 3s.",
+      "es": "Lanzar una Habilidad de Ejecución restaura 50 de Resistencia y otorga Tenacidad durante 3 s.",
+      "fr": "L'incantation d'une Compétence d'Exécution restaure 50 d'Endurance et confère Ténacité pendant 3 s.",
+      "ja": "とどめ技を使用後、気力を50回復し、3秒間継続する強靭効果を獲得。",
+      "ko": "처형 스킬 사용 후 자신의 인내력 50pt를 회복하고 3초 동안 강인 효과를 얻는다.",
+      "pt": "Conjurar uma Habilidade de Execução restaura 50 de Resistência e concede Tenacidade por 3s.",
+      "ru": "Применение Исполняющего навыка восстанавливает 50 Выносливости и дает Стойкость на 3 сек.",
+      "th": "หลังจากใช้ทักษะสังหาร จะทำให้ตนเองฟื้นฟูความทนทาน 50 จุด และได้รับผลลัพธ์ความแข็งแกร่งเป็นเวลา 3 วินาที",
+      "vi": "Sau khi dùng Kỹ năng xử quyết, bản thân phục hồi 50 điểm Sức bền và nhận được 3 giây Hiệu quả Kiên cường.",
+      "zh-Hans": "使用处决技后可使自身恢复50点耐力，并获得3秒强韧效果。",
+      "zh-Hant": "使用處決技後可使自身恢復50點耐力，並獲得3秒強韌效果。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160011,
+    "reference": "3800300580228858327"
+  },
+  "320811": {
+    "tags": [
+      "leftWeapon",
+      "rightWeapon"
+    ],
+    "description": "Casting an Execution Skill restores 20 Vitality. For the next 8s, Mystic Skill damage increases 20％ and healing restores 2 Vitality, up to 5 times.",
+    "translations": {
+      "de": "Das Wirken einer Ausführungsfertigkeit stellt 20 Vitalität wieder her. Für die nächsten 8 Sek. erhöht sich der Mystische Fertigkeit - Schaden um 20 % und Heilung stellt 2 Vitalität wieder her, bis zu 5-mal.",
+      "en": "Casting an Execution Skill restores 20 Vitality. For the next 8s, Mystic Skill damage increases 20％ and healing restores 2 Vitality, up to 5 times.",
+      "es": "El Lanzamiento de una Habilidad de Ejecución restaura 20 de Vitalidad. Durante los próximos 8 s, el Daño de Habilidad Mística aumenta un 20 % y la Curación restaura 2 de Vitalidad, hasta 5 veces.",
+      "fr": "Lancer une Compétence d'Exécution restaure 20 points de Vitalité. Pendant les 8 prochaines secondes, les Dégâts de Compétence Mystique augmentent de 20 % et le Soin restaure 2 points de Vitalité, jusqu'à 5 fois.",
+      "ja": "とどめ技を使用すると、自身の精気を20回復する。以降8秒間、自身が与える奇術ダメージ+20%。この期間中、自身が回復を行うたびに、追加で精気を2回復する。追加回復効果は最大5回まで発動可能。",
+      "ko": "처형 스킬 사용 후 자신의 원기 20pt를 회복한다. 이후 8초 동안 비결 피해가 20% 증가한다. 이 기간에 치유를 가할 때마다 원기 2pt를 추가로 회복한다. 최대 5회까지 발동한다.",
+      "pt": "Conjurar uma Habilidade de Execução restaura 20 de Vitalidade. Pelos próximos 8s, o Dano de Habilidade Mística aumenta em 20% e a cura restaura 2 de Vitalidade, até 5 vezes.",
+      "ru": "Применение Исполняющего навыка восстанавливает 20 ед. Жизненной силы. В течение следующих 8 с. урон мистического навыка увеличивается на 20%, а исцеление восстанавливает 2 ед. Жизненной силы (до 5 раз).",
+      "th": "หลังจากใช้ทักษะสังหาร จะทำให้ตนเองฟื้นฟูพลังวิญญาณ 20 จุด และภายใน 8 วินาทีถัดไป ศาสตร์ลึกลับความเสียหายเพิ่มขึ้น 20% และระหว่างช่วงเวลาดังกล่าว การรักษาที่ตนเองสร้างจะฟื้นฟูพลังวิญญาณเพิ่มเติม 2 จุด กระตุ้นได้สูงสุด 5 ครั้ง",
+      "vi": "Sau khi dùng Kỹ năng xử quyết, bản thân phục hồi 20 điểm Tinh nguyên, và trong 8 giây tiếp theo, Tăng Sát thương Kỳ thuật thêm 20%; đồng thời trong thời gian này, khi bản thân hồi phục có thể hồi thêm 2 điểm Tinh nguyên, tối đa kích hoạt 5 lần.",
+      "zh-Hans": "使用处决技后可使自身恢复20点精元，并使自身接下来8秒内造成奇术伤害增加20%，且期间自身造成治疗可额外回复2点精元，最多触发5次。",
+      "zh-Hant": "使用處決技後可使自身恢復20點精元，並使自身接下來8秒內造成奇術傷害增加20%，且期間自身造成治療可額外回復2點精元，最多觸發5次。"
+    },
+    "pool": 2208,
+    "passiveSkill": 22160012,
+    "reference": "13136497566486264305"
+  },
+  "320900": {
+    "tags": [
+      "helm"
+    ],
+    "description": "Using a Break Control Skill to remove Stagger or control grants Tenacity for 2s after Super Armor ends.",
+    "translations": {
+      "de": "Die Verwendung einer Kontrollbrech-Fähigkeit zum Entfernen von Taumeln oder Kontrolle gewährt Zähigkeit für 2s, nachdem die Super-Rüstung endet.",
+      "en": "Using a Break Control Skill to remove Stagger or control grants Tenacity for 2s after Super Armor ends.",
+      "es": "Usar una Habilidad de Romper Control para eliminar Tambaleo o Control otorga Tenacidad durante 2s después de que termine la Super Armadura.",
+      "fr": "L'utilisation d'une Compétence de Rupture de Contrôle pour retirer le Déséquilibre ou le Contrôle accorde Ténacité pendant 2 s après la fin de la Super Armure.",
+      "ja": "行動妨害解除技で自身の被撃または束縛状態を解除すると、覇体効果終了後さらに2秒間強靭効果を得る。",
+      "ko": "해제 스킬로 자신의 피격 또는 제어 상태 해제에 성공 시, 제어 불가 상태 종료 후 2초간 강인 효과를 추가로 얻는다.",
+      "pt": "Usar uma Habilidade de Quebra de Controle para remover Cambaleante ou controle concede Tenacidade por 2s após a Super Armadura terminar.",
+      "ru": "Использование Навыка снятия контроля для снятия Оглушения или контроля дает Стойкость на 2 сек. после окончания Сверхброни.",
+      "th": "เมื่อใช้ทักษะปลดสถานะควบคุมเพื่อปลดสถานะถูกโจมตีหรือติดสถานะควบคุมของตนเองสำเร็จ หลังจากผลลัพธ์ร่างแกร่งสิ้นสุดลง จะได้รับผลลัพธ์ความแข็งแกร่งเป็นเวลา 2 วินาที",
+      "vi": "Khi sử dụng Kỹ năng giải khống chế thành công giải trừ trạng thái bị tấn công hoặc chịu trạng thái kiểm soát của bản thân, sau khi hiệu quả Thân bá đạo kết thúc còn nhận được 2 giây hiệu quả Kiên cường.",
+      "zh-Hans": "使用解控技成功解除自身受击或受控制状态时，霸体效果结束后还会获得2秒强韧效果。",
+      "zh-Hant": "使用解控技成功解除自身受擊或受控制狀態時，霸體效果結束後還會獲得2秒強韌效果。"
+    },
+    "pool": 2209,
+    "passiveSkill": 22160101,
+    "reference": "7906493311972896635"
+  },
+  "320901": {
+    "tags": [
+      "helm"
+    ],
+    "description": "Using a Break Control Skill to remove Stagger or control effects recovers 30 Endurance.",
+    "translations": {
+      "de": "Die Verwendung einer Kontrollbrech-Fähigkeit zum Entfernen von Taumeln oder Kontrolleffekten stellt 30 Ausdauer wieder her.",
+      "en": "Using a Break Control Skill to remove Stagger or control effects recovers 30 Endurance.",
+      "es": "Usar una Habilidad de Romper Control para eliminar Tambaleo o efectos de control recupera 30 de Resistencia.",
+      "fr": "L'utilisation d'une Compétence de Rupture de Contrôle pour retirer le Déséquilibre ou les effets de contrôle permet de récupérer 30 d'Endurance.",
+      "ja": "行動妨害解除技で自身の被撃または束縛状態を解除すると、自身の気力を30ポイント回復",
+      "ko": "해제 스킬로 자신의 피격 또는 제어 상태 해제에 성공 시, 인내력 30pt를 회복한다.",
+      "pt": "Usar uma Habilidade de Quebra de Controle para remover efeitos de Cambaleante ou controle recupera 30 de Resistência.",
+      "ru": "Использование Навыка снятия контроля для снятия Оглушения или эффектов контроля восстанавливает 30 ед. Выносливости.",
+      "th": "เมื่อใช้ทักษะปลดสถานะควบคุมเพื่อปลดสถานะถูกโจมตีหรือติดสถานะควบคุมของตนเองสำเร็จ จะฟื้นฟูความทนทานให้ตนเอง 30 จุด",
+      "vi": "Khi sử dụng Kỹ năng giải khống chế thành công giải trừ trạng thái bị tấn công hoặc chịu trạng thái kiểm soát của bản thân, phục hồi 30 điểm Sức bền cho bản thân.",
+      "zh-Hans": "使用解控技成功解除自身受击或受控制状态时，恢复自身30点耐力。",
+      "zh-Hant": "使用解控技成功解除自身受擊或受控制狀態時，恢復自身30點耐力。"
+    },
+    "pool": 2209,
+    "passiveSkill": 22160102,
+    "reference": "229961657236895259"
+  },
+  "320902": {
+    "tags": [
+      "helm"
+    ],
+    "description": "Using a Break Control Skill to remove Stagger or control effects increases your Qi damage by 20% over the next 5 seconds.",
+    "translations": {
+      "de": "Die Verwendung einer Kontrollbrech-Fähigkeit zum Entfernen von Taumeln oder Kontrolleffekten erhöht deinen Qi-Schaden in den nächsten 5 Sekunden um 20 %.",
+      "en": "Using a Break Control Skill to remove Stagger or control effects increases your Qi damage by 20% over the next 5 seconds.",
+      "es": "Usar una Habilidad de Romper Control para eliminar Tambaleo o efectos de control aumenta tu Daño de Qi en un 20% durante los siguientes 5 segundos.",
+      "fr": "L'utilisation d'une Compétence de Rupture de Contrôle pour retirer le Déséquilibre ou les effets de contrôle augmente vos Dégâts de Qi de 20 % pendant les 5 prochaines secondes.",
+      "ja": "行動妨害解除技で自身の攻撃を受けるか束縛状態を解除すると、5秒間は与える真気ダメージ+20%",
+      "ko": "해제 스킬로 자신의 피격 또는 제어 상태 해제에 성공 시, 5초 동안 자신이 가하는 진기 피해가 20% 증가한다.",
+      "pt": "Usar uma Habilidade de Quebra de Controle para remover efeitos de Cambaleante ou controle aumenta seu Dano de Qi em 20% pelos próximos 5 segundos.",
+      "ru": "Использование Навыка снятия контроля для снятия Оглушения или эффектов контроля увеличивает ваш Урон Ци на 20% в течение следующих 5 сек.",
+      "th": "เมื่อใช้ทักษะปลดสถานะควบคุมเพื่อปลดสถานะถูกโจมตีหรือติดสถานะควบคุมของตนเองสำเร็จ จะทำให้ความเสียหายพลังลมปราณที่ตนเองสร้างขึ้นภายใน 5 วินาทีถัดไป เพิ่มขึ้น 20%",
+      "vi": "Khi sử dụng Kỹ năng giải khống chế thành công giải trừ trạng thái bị tấn công hoặc chịu trạng thái kiểm soát của bản thân, khiến bản thân trong 5 giây tiếp theo gây sát thương Chân khí tăng 20%.",
+      "zh-Hans": "使用解控技成功解除自身受击或受控制状态时，使自身接下来5秒内造成真气伤害增加20%。",
+      "zh-Hant": "使用解控技成功解除自身受擊或受控制狀態時，使自身接下來5秒內造成真氣傷害增加20%。"
+    },
+    "pool": 2209,
+    "passiveSkill": 22160103,
+    "reference": "1467430084793850203"
+  },
+  "320903": {
+    "tags": [
+      "helm"
+    ],
+    "description": "Using a Break Control Skill to remove Stagger or control grants Tenacity for 2.8s after Super Armor ends.",
+    "translations": {
+      "de": "Die Verwendung einer Kontrollbrech-Fähigkeit zum Entfernen von Taumeln oder Kontrolle gewährt nach Ende der Super-Rüstung für 2.8 Sek. Zähigkeit.",
+      "en": "Using a Break Control Skill to remove Stagger or control grants Tenacity for 2.8s after Super Armor ends.",
+      "es": "Usar una Habilidad de Romper Control para Eliminar el Tambaleo o Control otorga Tenacidad durante 2.8 s después de que termina la Super Armadura.",
+      "fr": "Utiliser une Compétence de Rupture de Contrôle pour retirer le Déséquilibre ou le contrôle confère de la Ténacité pendant 2.8 s après la fin de la Super Armure.",
+      "ja": "行動妨害解除技で自身の被撃または束縛状態を解除すると、覇体効果終了後さらに2.8秒間強靭効果を得る。",
+      "ko": "해제 스킬로 자신의 피격 또는 제어 상태 해제에 성공 시, 제어 불가 상태 종료 후 2.8초간 강인 효과를 추가로 얻는다.",
+      "pt": "Usar uma Habilidade de Quebra de Controle para remover Cambaleante ou controle concede Tenacidade por 2.8s após o fim da Super Armadura.",
+      "ru": "Использование Навыка снятия контроля для удаления Оглушения или контроля дает Стойкость на 2.8 с. после окончания действия Сверхброни.",
+      "th": "เมื่อใช้ทักษะปลดสถานะควบคุมปลดสถานะถูกโจมตีหรือติดสถานะควบคุมของตนเองสำเร็จ หลังจากผลลัพธ์ร่างแกร่งสิ้นสุดลง จะได้รับผลลัพธ์ความแข็งแกร่งเป็นเวลา 2.8 วินาที",
+      "vi": "Khi dùng Kỹ năng giải khống chế thành công giải trừ trạng thái Bị tấn công hoặc Chịu trạng thái kiểm soát của bản thân, sau khi Hiệu quả Thân bá đạo kết thúc sẽ nhận thêm 2.8 giây Hiệu quả Kiên cường.",
+      "zh-Hans": "使用解控技成功解除自身受击或受控制状态时，霸体效果结束后还会获得2.8秒强韧效果。",
+      "zh-Hant": "使用解控技成功解除自身受擊或受控制狀態時，霸體效果結束後還會獲得2.8秒強韌效果。"
+    },
+    "pool": 2209,
+    "passiveSkill": 22160104,
+    "reference": "7666693800398592764"
+  },
+  "320904": {
+    "tags": [
+      "helm"
+    ],
+    "description": "Using a Break Control Skill to remove Stagger or control restores 30 Endurance and reduces CD by 4s. Attuning can reduce Break Control Skill CD by up to 4s.",
+    "translations": {
+      "de": "Die Verwendung einer Kontrollbrech-Fähigkeit zum Entfernen von Taumeln oder Kontrolle stellt 30 Ausdauer wieder her und verringert die Abklingzeit um 4 Sek. Harmonisierung kann die Abklingzeit der Kontrollbrech-Fähigkeit um bis zu 4 Sek. verringern.",
+      "en": "Using a Break Control Skill to remove Stagger or control restores 30 Endurance and reduces CD by 4s. Attuning can reduce Break Control Skill CD by up to 4s.",
+      "es": "Usar una Habilidad de Romper Control para Eliminar el Tambaleo o Control restaura 30 de Resistencia y reduce el TdR en 4 s. Sintonizando puede reducir el TdR de la Habilidad de Romper Control hasta en 4 s.",
+      "fr": "Utiliser une Compétence de Rupture de Contrôle pour retirer le Déséquilibre ou le contrôle restaure 30 points d'Endurance et réduit le TdR de 4 s. L'Accordage peut réduire le TdR de la Compétence de Rupture de Contrôle jusqu'à 4 s.",
+      "ja": "行動妨害解除技で自身の被撃または束縛状態を解除した場合、自身の気力を30回復し、行動妨害解除技のCD₋4秒。定音系効果によるCD短縮は、最大4秒まで。",
+      "ko": "해제 스킬로 자신의 피격 또는 제어 상태 해제에 성공 시, 인내력 30pt를 회복하고 해제 스킬의 쿨타임이 4초 감소한다. 정음 계열 효과로 감소할 수 있는 해제 스킬 쿨타임은 최대 4초다.",
+      "pt": "Usar uma Habilidade de Quebra de Controle para remover Cambaleante ou controle restaura 30 de Resistência e reduz a Recarga em 4s. Sintonizando pode reduzir a Recarga da Habilidade de Quebra de Controle em até 4s.",
+      "ru": "Использование Навыка снятия контроля для удаления Оглушения или контроля восстанавливает 30 ед. Выносливости и сокращает время перезарядки на 4 с. Настройка может сократить время перезарядки Навыка снятия контроля максимум на 4 с.",
+      "th": "เมื่อใช้ทักษะปลดสถานะควบคุมปลดสถานะถูกโจมตีหรือติดสถานะควบคุมของตนเองสำเร็จ จะฟื้นฟูความทนทานของตนเอง 30 จุด และลดเวลาปรับลมหายใจของทักษะปลดสถานะควบคุมลง 4 วินาที ผลลัพธ์ประเภทกำหนดเสียงลดเวลาปรับลมหายใจของทักษะปลดสถานะควบคุมได้สูงสุด 4 วินาที",
+      "vi": "Khi dùng Kỹ năng giải khống chế thành công giải trừ trạng thái Bị tấn công hoặc Chịu trạng thái kiểm soát của bản thân, phục hồi 30 điểm Sức bền và giảm 4 giây Thời gian điều hòa hơi thở của Kỹ năng giải khống chế. Hiệu quả loại Định Âm tối đa giảm 4 giây Thời gian điều hòa hơi thở của Kỹ năng giải khống chế.",
+      "zh-Hans": "使用解控技成功解除自身受击或受控制状态时，恢复自身30点耐力，并减少解控技4秒调息时间。定音类效果最多减少解控技4秒调息时间。",
+      "zh-Hant": "使用解控技成功解除自身受擊或受控制狀態時，恢復自身30點耐力，並減少解控技4秒調息時間。定音類效果最多減少解控技4秒調息時間。"
+    },
+    "pool": 2209,
+    "passiveSkill": 22160105,
+    "reference": "9938856158503546280"
+  },
+  "320905": {
+    "tags": [
+      "helm"
+    ],
+    "description": "Using a Break Control Skill to remove Stagger or control effects increases your HP damage and Qi damage by 20% over the next 5 seconds.",
+    "translations": {
+      "de": "Die Verwendung einer Kontrollbrech-Fähigkeit zum Entfernen von Taumeln oder Kontrolle-Effekten erhöht in den nächsten 5 Sekunden deinen HP-Schaden und Qi-Schaden um 20 %.",
+      "en": "Using a Break Control Skill to remove Stagger or control effects increases your HP damage and Qi damage by 20% over the next 5 seconds.",
+      "es": "Usar una Habilidad de Romper Control para Eliminar los efectos de Tambaleo o Control aumenta tu Daño de HP y Daño de Qi en un 20 % durante los próximos 5 segundos.",
+      "fr": "Utiliser une Compétence de Rupture de Contrôle pour retirer les effets de Déséquilibre ou de contrôle augmente vos Dégâts de PV et vos Dégâts de Qi de 20 % pendant les 5 prochaines secondes.",
+      "ja": "行動妨害解除技で自身の被撃または束縛状態を解除すると、5秒間は自身の与える気血ダメージと真気ダメージ+20%",
+      "ko": "해제 스킬로 자신의 피격 또는 제어 상태 해제에 성공 시, 다음 5초 동안 자신이 입히는 기혈 피해와 진기 피해가 20% 증가한다.",
+      "pt": "Usar uma Habilidade de Quebra de Controle para remover efeitos de Cambaleante ou controle aumenta seu Dano de HP e Dano de Qi em 20% pelos próximos 5 segundos.",
+      "ru": "Использование Навыка снятия контроля для удаления эффектов Оглушения или контроля увеличивает ваш урон по HP и урон Ци на 20% в течение следующих 5 секунд.",
+      "th": "เมื่อใช้ทักษะปลดสถานะควบคุมปลดสถานะถูกโจมตีหรือติดสถานะควบคุมของตนเองสำเร็จ จะทำให้ภายใน 5 วินาทีถัดไป ความเสียหายต่อพลังชีวิตและความเสียหายพลังลมปราณที่ตนเองสร้างเพิ่มขึ้น 20%",
+      "vi": "Khi dùng Kỹ năng giải khống chế thành công giải trừ trạng thái Bị tấn công hoặc Chịu trạng thái kiểm soát của bản thân, trong 5 giây tiếp theo, Sát thương khí huyết và Sát thương Chân khí gây ra tăng 20%.",
+      "zh-Hans": "使用解控技成功解除自身受击或受控制状态时，使自身接下来5秒内造成气血伤害和真气伤害增加20%。",
+      "zh-Hant": "使用解控技成功解除自身受擊或受控制狀態時，使自身接下來5秒內造成氣血傷害和真氣傷害增加20%。"
+    },
+    "pool": 2209,
+    "passiveSkill": 22160106,
+    "reference": "9043330964894554864"
+  },
+  "321000": {
+    "tags": [
+      "armor"
+    ],
+    "description": "Damage taken is reduced by 20% while being hit or controlled.",
+    "translations": {
+      "de": "Der erlittene Schaden wird um 20 % verringert, während man getroffen oder kontrolliert wird.",
+      "en": "Damage taken is reduced by 20% while being hit or controlled.",
+      "es": "El Daño recibido se reduce en un 20% al recibir un Golpe o estar Controlado.",
+      "fr": "Les Dégâts subis sont réduits de 20 % lorsque vous subissez un Coup ou êtes Contrôlé.",
+      "ja": "自身が被弾または制御状態の時、被ダメージ-20%。",
+      "ko": "피격 당하거나 제어 상태일 때, 받는 피해가 20% 감소한다.",
+      "pt": "O dano recebido é reduzido em 20% ao sofrer um golpe ou ser controlado.",
+      "ru": "Получаемый Урон снижается на 20% при получении Удара или нахождении Под контролем.",
+      "th": "ขณะที่ตนเองอยู่ในสถานะถูกโจมตีหรือติดสถานะควบคุม ความเสียหายที่ได้รับจะลดลง 20%",
+      "vi": "Khi bản thân ở trạng thái bị tấn công hoặc chịu khống chế, sát thương phải chịu giảm 20%.",
+      "zh-Hans": "自身处于受击或受控状态时，受到的伤害降低20%。",
+      "zh-Hant": "自身處於受擊或受控狀態時，受到的傷害降低20%。"
+    },
+    "pool": 2210,
+    "passiveSkill": 22160201,
+    "reference": "6356020346841485925"
+  },
+  "321001": {
+    "tags": [
+      "armor"
+    ],
+    "description": "Reduces damage taken from Mystic Skills by 25%.",
+    "translations": {
+      "de": "Verringert den durch mystische Fähigkeiten erlittenen Schaden um 25 %.",
+      "en": "Reduces damage taken from Mystic Skills by 25%.",
+      "es": "Reduce el Daño recibido de las Habilidades Místicas en un 25%.",
+      "fr": "Réduit les Dégâts subis par les Compétences Mystiques de 25 %.",
+      "ja": "自身が受ける奇術ダメージ-25%",
+      "ko": "자신이 받는 비결 피해가 25% 감소한다.",
+      "pt": "Reduz o dano recebido de Habilidades Místicas em 25%.",
+      "ru": "Снижает получаемый Урон от Мистических Навыков на 25%.",
+      "th": "ความเสียหายจากศาสตร์ลึกลับที่ตนเองได้รับลดลง 25%",
+      "vi": "Sát thương kỳ thuật mà bản thân phải chịu giảm 25%.",
+      "zh-Hans": "自身受到的奇术伤害降低25%。",
+      "zh-Hant": "自身受到的奇術傷害降低25%。"
+    },
+    "pool": 2210,
+    "passiveSkill": 22160202,
+    "reference": "13702706556353401184"
+  },
+  "321002": {
+    "tags": [
+      "armor"
+    ],
+    "description": "Reduces damage taken from Martial Arts by 25%.",
+    "translations": {
+      "de": "Verringert den durch Kampfkünste erlittenen Schaden um 25 %.",
+      "en": "Reduces damage taken from Martial Arts by 25%.",
+      "es": "Reduce el Daño recibido de las Artes Marciales en un 25%.",
+      "fr": "Réduit les Dégâts subis par les Arts Martiaux de 25 %.",
+      "ja": "自身が受ける武術技ダメージ-25%。",
+      "ko": "자신이 받는 무술 피해가 25% 감소한다.",
+      "pt": "Reduz o dano recebido de Artes Marciais em 25%.",
+      "ru": "Снижает получаемый Урон от Боевых Искусств на 25%.",
+      "th": "ความเสียหายศิลปะการต่อสู้ที่ตนเองได้รับลดลง 25%",
+      "vi": "Sát thương võ học mà bản thân phải chịu giảm 25%.",
+      "zh-Hans": "自身受到的武学伤害降低25%。",
+      "zh-Hant": "自身受到的武學傷害降低25%。"
+    },
+    "pool": 2210,
+    "passiveSkill": 22160203,
+    "reference": "3226715925470849616"
+  },
+  "321003": {
+    "tags": [
+      "armor"
+    ],
+    "description": "Damage taken is reduced by 28% while being hit or controlled.",
+    "translations": {
+      "de": "Erlittener Schaden wird um 28 % verringert, während du einen Treffer erleidest oder kontrolliert wirst.",
+      "en": "Damage taken is reduced by 28% while being hit or controlled.",
+      "es": "El Daño recibido se reduce en un 28 % al recibir un Golpe o estar Controlado.",
+      "fr": "Les Dégâts subis sont réduits de 28 % lorsque vous recevez un Coup ou êtes Contrôlé.",
+      "ja": "自身が被撃または妨害状態の時、被ダメージ-28%。",
+      "ko": "피격 당하거나 제어 상태일 때, 받는 피해가 28% 감소한다.",
+      "pt": "O dano recebido é reduzido em 28% enquanto estiver sendo golpeado ou controlado.",
+      "ru": "Получаемый урон снижается на 28% при получении удара или нахождении под контролем.",
+      "th": "เมื่อตนเองอยู่ในสถานะถูกโจมตีหรือถูกควบคุม ความเสียหายที่ได้รับจะลดลง 28%",
+      "vi": "Khi bản thân đang trong trạng thái bị tấn công hoặc bị khống chế, sát thương phải chịu giảm 28%.",
+      "zh-Hans": "自身处于受击或受控状态时，受到的伤害降低28%。",
+      "zh-Hant": "自身處於受擊或受控狀態時，受到的傷害降低28%。"
+    },
+    "pool": 2210,
+    "passiveSkill": 22160204,
+    "reference": "13331264611277568268"
+  },
+  "321004": {
+    "tags": [
+      "armor"
+    ],
+    "description": "Reduces damage taken from Mystic Skills by 35%.",
+    "translations": {
+      "de": "Verringert den durch Mystische Fertigkeiten erlittenen Schaden um 35 %.",
+      "en": "Reduces damage taken from Mystic Skills by 35%.",
+      "es": "Reduce el daño recibido de Habilidades Místicas en un 35%.",
+      "fr": "Réduit les dégâts subis par les Compétences Mystiques de 35%.",
+      "ja": "自身が受ける奇術ダメージ-35%",
+      "ko": "자신이 받는 비결 피해가 35% 감소한다.",
+      "pt": "Reduz o dano recebido de Habilidades Místicas em 35%.",
+      "ru": "Снижает урон, получаемый от мистических навыков, на 35%.",
+      "th": "ความเสียหายจากศาสตร์ลึกลับที่ตนเองได้รับลดลง 35%",
+      "vi": "Sát thương kỳ thuật bản thân phải chịu giảm 35%.",
+      "zh-Hans": "自身受到的奇术伤害降低35%。",
+      "zh-Hant": "自身受到的奇術傷害降低35%。"
+    },
+    "pool": 2210,
+    "passiveSkill": 22160205,
+    "reference": "11237165914387253884"
+  },
+  "321005": {
+    "tags": [
+      "armor"
+    ],
+    "description": "Reduces damage taken from Martial Arts by 35%.",
+    "translations": {
+      "de": "Verringert den durch Kampfkünste erlittenen Schaden um 35 %.",
+      "en": "Reduces damage taken from Martial Arts by 35%.",
+      "es": "Reduce el daño recibido de Artes Marciales en un 35%.",
+      "fr": "Réduit les dégâts subis par les Arts Martiaux de 35%.",
+      "ja": "自身が受ける武術技ダメージ-35%。",
+      "ko": "자신이 받는 무술 피해가 35% 감소한다.",
+      "pt": "Reduz o dano recebido de Artes Marciais em 35%.",
+      "ru": "Снижает урон, получаемый от боевых искусств, на 35%.",
+      "th": "ความเสียหายศิลปะการต่อสู้ที่ตนเองได้รับลดลง 35%",
+      "vi": "Sát thương võ học bản thân phải chịu giảm 35%.",
+      "zh-Hans": "自身受到的武学伤害降低35%。",
+      "zh-Hant": "自身受到的武學傷害降低35%。"
+    },
+    "pool": 2210,
+    "passiveSkill": 22160206,
+    "reference": "4438101830116559131"
+  },
+  "321100": {
+    "tags": [
+      "greaves"
+    ],
+    "description": "After dodging an enemy attack, recover 15 Qi. 10-second trigger interval.",
+    "translations": {
+      "de": "Nach dem Ausweichen eines feindlichen Angriffs werden 15 Qi wiederhergestellt. 10 Sekunden Auslöseintervall.",
+      "en": "After dodging an enemy attack, recover 15 Qi. 10-second trigger interval.",
+      "es": "Después de esquivar el Ataque de un Enemigo, recuperas 15 de Qi. Intervalo de Disparador de 10 segundos.",
+      "fr": "Après avoir esquivé une Attaque ennemie, vous récupérez 15 de Qi. Intervalle de déclenchement de 10 secondes.",
+      "ja": "回避で敵の攻撃を無効化すると、自身の真気を15ポイント回復、発動間隔10秒",
+      "ko": "회피로 적의 공격을 성공적으로 막아내면, 자신의 진기 15pt를 회복한다. 발동 간격 10초.",
+      "pt": "Após esquivar de um ataque inimigo, recupera 15 de Qi. Intervalo de gatilho de 10 segundos.",
+      "ru": "После уклонения от Атаки Врага восстанавливает 15 ед. Ци. Интервал срабатывания: 10 сек.",
+      "th": "หลังจากหลบหลีกสำเร็จและลบล้างการโจมตีของศัตรู จะฟื้นฟูพลังลมปราณให้ตนเอง 15 จุด ช่วงเวลากระตุ้น 10 วินาที",
+      "vi": "Sau khi tránh né thành công triệt tiêu đòn tấn công của địch, giúp bản thân phục hồi 15 điểm Chân khí, thời gian kích hoạt cách nhau 10 giây.",
+      "zh-Hans": "闪避成功抵消敌方攻击后，使自身恢复15点真气，触发间隔10秒。",
+      "zh-Hant": "閃避成功抵消敵方攻擊後，自身恢復15點真氣，觸發間隔10秒。"
+    },
+    "pool": 2211,
+    "passiveSkill": 22160301,
+    "reference": "14581708974835474938"
+  },
+  "321101": {
+    "tags": [
+      "greaves"
+    ],
+    "description": "After dodging an enemy attack, recover 6% of Max HP. 10-second trigger interval.",
+    "translations": {
+      "de": "Nach dem Ausweichen eines feindlichen Angriffs werden 6 % der maximalen HP wiederhergestellt. 10 Sekunden Auslöseintervall.",
+      "en": "After dodging an enemy attack, recover 6% of Max HP. 10-second trigger interval.",
+      "es": "Después de esquivar el Ataque de un Enemigo, recuperas el 6% de tu Vida Máxima. Intervalo de Disparador de 10 segundos.",
+      "fr": "Après avoir esquivé une Attaque ennemie, vous récupérez 6 % de vos PV Max. Intervalle de déclenchement de 10 secondes.",
+      "ja": "回避で敵の攻撃を無効化すると、自身の最大気血を6%回復、発動間隔10秒",
+      "ko": "회피로 적의 공격을 성공적으로 막아내면, 자신의 최대 기혈을 6% 회복한다. 발동 간격 10초.",
+      "pt": "Após esquivar de um ataque inimigo, recupera 6% do HP Máximo. Intervalo de gatilho de 10 segundos.",
+      "ru": "После уклонения от Атаки Врага восстанавливает 6% от Макс. HP. Интервал срабатывания: 10 сек.",
+      "th": "หลังจากหลบหลีกสำเร็จและลบล้างการโจมตีของศัตรู จะฟื้นฟูพลังชีวิตสูงสุดให้ตนเอง 6% ช่วงเวลากระตุ้น 10 วินาที",
+      "vi": "Sau khi tránh né thành công triệt tiêu đòn tấn công của địch, giúp bản thân phục hồi 6% Khí huyết tối đa, thời gian kích hoạt cách nhau 10 giây.",
+      "zh-Hans": "闪避成功抵消敌方攻击后，使自身恢复6%最大气血，触发间隔10秒。",
+      "zh-Hant": "閃避成功抵消敵方攻擊後，使自身恢復6%最大氣血，觸發間隔10秒。"
+    },
+    "pool": 2211,
+    "passiveSkill": 22160302,
+    "reference": "5950276322576416799"
+  },
+  "321102": {
+    "tags": [
+      "greaves"
+    ],
+    "description": "After dodging an enemy attack, recover 20 Endurance. 5-second trigger interval.",
+    "translations": {
+      "de": "Erholt 20 Ausdauer nach dem Ausweichen eines feindlichen Angriffs. 5 Sekunden Auslöserintervall.",
+      "en": "After dodging an enemy attack, recover 20 Endurance. 5-second trigger interval.",
+      "es": "Después de esquivar un ataque enemigo, recuperas 20 de Resistencia. Intervalo de disparador de 5 segundos.",
+      "fr": "Après avoir esquivé une attaque ennemie, récupère 20 d'Endurance. Intervalle de déclenchement de 5 secondes.",
+      "ja": "回避で敵の攻撃を無効化すると、気力を20ポイント回復、発動間隔5秒。",
+      "ko": "적의 공격을 성공적으로 회피하면 인내력을 20pt 회복한다. 발동 대기시간 5초.",
+      "pt": "Após esquivar de um ataque inimigo, recupera 20 de Resistência. Intervalo de gatilho de 5 segundos.",
+      "ru": "После уклонения от атаки врага восстанавливает 20 выносливости. Интервал срабатывания: 5 сек.",
+      "th": "หลบหลีกสำเร็จและลบล้างการโจมตีของศัตรูแล้ว ฟื้นฟูความทนทาน 20 จุด ช่วงเวลากระตุ้น 5 วินาที",
+      "vi": "Sau khi tránh né thành công và hóa giải đòn tấn công của kẻ địch, phục hồi 20 điểm Sức bền, thời gian kích hoạt cách nhau 5 giây.",
+      "zh-Hans": "闪避成功抵消敌方攻击后，恢复20点耐力，触发间隔5秒。",
+      "zh-Hant": "閃避成功抵消敵方攻擊後，恢復20點耐力，觸發間隔5秒。"
+    },
+    "pool": 2211,
+    "passiveSkill": 22160303,
+    "reference": "14219393293496504059"
+  },
+  "321103": {
+    "tags": [
+      "greaves"
+    ],
+    "description": "After dodging an enemy attack, recover 20 Qi. 10-second trigger interval.",
+    "translations": {
+      "de": "Nach dem Ausweichen vor einem feindlichen Angriff werden 20 Qi wiederhergestellt. Auslöseintervall von 10 Sekunden.",
+      "en": "After dodging an enemy attack, recover 20 Qi. 10-second trigger interval.",
+      "es": "Después de esquivar un ataque enemigo, recupera 20 de Qi. Intervalo de activación de 10 segundos.",
+      "fr": "Après avoir esquivé une attaque ennemie, récupérer 20 Qi. Intervalle de déclencheur de 10 secondes.",
+      "ja": "回避で敵の攻撃を無効化すると、自身の真気を20ポイント回復、発動間隔10秒",
+      "ko": "회피로 적의 공격을 성공적으로 막아내면, 자신의 진기 20pt를 회복한다. 발동 간격 10초.",
+      "pt": "Após esquivar de um ataque inimigo, recupera 20 de Qi. Intervalo de gatilho de 10 segundos.",
+      "ru": "После уклонения от атаки врага восстанавливает 20 Ци. Интервал срабатывания: 10 сек.",
+      "th": "เมื่อหลบหลีกสำเร็จและลบล้างการโจมตีของศัตรู จะฟื้นฟูพลังลมปราณ 20 จุดให้ตนเอง ช่วงเวลากระตุ้น 10 วินาที",
+      "vi": "Sau khi tránh né thành công và hóa giải đòn tấn công của kẻ địch, bản thân phục hồi 20 điểm chân khí, thời gian kích hoạt giãn cách 10 giây.",
+      "zh-Hans": "闪避成功抵消敌方攻击后，使自身恢复20点真气，触发间隔10秒。",
+      "zh-Hant": "閃避成功抵消敵方攻擊後，自身恢復20點真氣，觸發間隔10秒。"
+    },
+    "pool": 2211,
+    "passiveSkill": 22160304,
+    "reference": "6108826601590539503"
+  },
+  "321104": {
+    "tags": [
+      "greaves"
+    ],
+    "description": "After dodging an enemy attack, recover 8% of Max HP. 10-second trigger interval.",
+    "translations": {
+      "de": "Nach dem Ausweichen vor einem feindlichen Angriff werden 8 % der maximalen HP wiederhergestellt. Auslöseintervall von 10 Sekunden.",
+      "en": "After dodging an enemy attack, recover 8% of Max HP. 10-second trigger interval.",
+      "es": "Después de esquivar un ataque enemigo, recupera un 8% de la Vida Máxima. Intervalo de activación de 10 segundos.",
+      "fr": "Après avoir esquivé une attaque ennemie, récupérer 8% des PV Max. Intervalle de déclencheur de 10 secondes.",
+      "ja": "回避で敵の攻撃を無効化すると、自身の最大気血を8%回復、発動間隔10秒",
+      "ko": "회피로 적의 공격을 성공적으로 막아내면, 자신의 최대 기혈을 8% 회복한다. 발동 간격 10초.",
+      "pt": "Após esquivar de um ataque inimigo, recupera 8% do HP Máximo. Intervalo de gatilho de 10 segundos.",
+      "ru": "После уклонения от атаки врага восстанавливает 8% от макс. HP. Интервал срабатывания: 10 сек.",
+      "th": "เมื่อหลบหลีกสำเร็จและลบล้างการโจมตีของศัตรู จะฟื้นฟูพลังชีวิตสูงสุด 8% ให้ตนเอง ช่วงเวลากระตุ้น 10 วินาที",
+      "vi": "Sau khi tránh né thành công và hóa giải đòn tấn công của kẻ địch, bản thân phục hồi 8% khí huyết tối đa, thời gian kích hoạt giãn cách 10 giây.",
+      "zh-Hans": "闪避成功抵消敌方攻击后，使自身恢复8%最大气血，触发间隔10秒。",
+      "zh-Hant": "閃避成功抵消敵方攻擊後，使自身恢復8%最大氣血，觸發間隔10秒。"
+    },
+    "pool": 2211,
+    "passiveSkill": 22160305,
+    "reference": "9605572351961907644"
+  },
+  "321105": {
+    "tags": [
+      "greaves"
+    ],
+    "description": "After dodging an enemy attack, recover 20 Endurance. Dodging costs no Endurance for the next 2s. 5-second trigger interval.",
+    "translations": {
+      "de": "Nach dem Ausweichen vor einem feindlichen Angriff werden 20 Ausdauer wiederhergestellt. Das Ausweichen kostet in den nächsten 2 Sek. keine Ausdauer. Auslöseintervall von 5 Sekunden.",
+      "en": "After dodging an enemy attack, recover 20 Endurance. Dodging costs no Endurance for the next 2s. 5-second trigger interval.",
+      "es": "Después de esquivar un ataque enemigo, recupera 20 de Resistencia. Esquivar no cuesta Resistencia durante los siguientes 2 s. Intervalo de activación de 5 segundos.",
+      "fr": "Après avoir esquivé une attaque ennemie, récupérer 20 Endurance. L'esquive ne coûte aucune Endurance pendant les 2 prochaines secondes. Intervalle de déclencheur de 5 secondes.",
+      "ja": "回避で敵の攻撃を無効化すると、気力を20ポイント回復し、その後2秒間は回避で気力を消費しない。発動間隔5秒。",
+      "ko": "적의 공격을 성공적으로 회피하면 인내력을 20pt 회복하고, 이후 2초 동안 회피할 때 인내력을 소모하지 않는다. 발동 대기시간 5초.",
+      "pt": "Após esquivar de um ataque inimigo, recupera 20 de Resistência. Esquivar não custa Resistência pelos próximos 2s. Intervalo de gatilho de 5 segundos.",
+      "ru": "После уклонения от атаки врага восстанавливает 20 выносливости. В течение следующих 2 сек. уклонение не расходует выносливость. Интервал срабатывания: 5 сек.",
+      "th": "เมื่อหลบหลีกสำเร็จและลบล้างการโจมตีของศัตรู จะฟื้นฟูความทนทาน 20 จุด และภายใน 2 วินาทีถัดไป การหลบหลีกจะไม่ใช้ความทนทาน ช่วงเวลากระตุ้น 5 วินาที",
+      "vi": "Sau khi tránh né thành công và hóa giải đòn tấn công của kẻ địch, phục hồi 20 điểm sức bền, đồng thời trong 2 giây tiếp theo tránh né không tiêu hao sức bền, thời gian kích hoạt giãn cách 5 giây.",
+      "zh-Hans": "闪避成功抵消敌方攻击后，恢复20点耐力，且接下来2秒内闪避无需消耗耐力，触发间隔5秒。",
+      "zh-Hant": "閃避成功抵消敵方攻擊後，恢復20點耐力，且接下來2秒內閃避無需消耗耐力，觸發間隔5秒。"
+    },
+    "pool": 2211,
+    "passiveSkill": 22160306,
+    "reference": "11413021868528606230"
+  },
+  "321200": {
+    "tags": [
+      "bracer"
+    ],
+    "description": "Recover 8 Vitality upon a successful deflection. 5-second trigger interval.",
+    "translations": {
+      "de": "Erholt 8 Vitalität bei einer erfolgreichen Abwehr. 5 Sekunden Auslöserintervall.",
+      "en": "Recover 8 Vitality upon a successful deflection. 5-second trigger interval.",
+      "es": "Recuperas 8 de Vitalidad tras un desvío exitoso. Intervalo de disparador de 5 segundos.",
+      "fr": "Récupère 8 de Vitalité lors d'une déviation réussie. Intervalle de déclenchement de 5 secondes.",
+      "ja": "受け流しすると、追加で精気を8ポイント回復、発動間隔5秒",
+      "ko": "받아치기 성공 시 추가로 원기 8pt를 회복하며, 5초마다 한 번만 발동한다.",
+      "pt": "Recupera 8 de Vitalidade após uma deflexão bem-sucedida. Intervalo de gatilho de 5 segundos.",
+      "ru": "Восстанавливает 8 жизненной силы при успешном отражении. Интервал срабатывания: 5 сек.",
+      "th": "เมื่อปลดปล่อยพลังสำเร็จ ฟื้นฟูพลังวิญญาณเพิ่มเติม 8 จุด ช่วงเวลากระตุ้น 5 วินาที",
+      "vi": "Khi Giải thế thành công, phục hồi thêm 8 điểm Tinh nguyên, thời gian kích hoạt cách nhau 5 giây.",
+      "zh-Hans": "卸势成功时，额外恢复8点精元，触发间隔5秒。",
+      "zh-Hant": "卸勢成功時，額外恢復8點精元，觸發間隔5秒。"
+    },
+    "pool": 2212,
+    "passiveSkill": 22160401,
+    "reference": "14056489502338370571"
+  },
+  "321201": {
+    "tags": [
+      "bracer"
+    ],
+    "description": "Recover 12 Qi upon a successful deflection. 10-second trigger interval.",
+    "translations": {
+      "de": "Erholt 12 Qi bei einer erfolgreichen Abwehr. 10 Sekunden Auslöserintervall.",
+      "en": "Recover 12 Qi upon a successful deflection. 10-second trigger interval.",
+      "es": "Recuperas 12 de Qi tras un desvío exitoso. Intervalo de disparador de 10 segundos.",
+      "fr": "Récupère 12 de Qi lors d'une déviation réussie. Intervalle de déclenchement de 10 secondes.",
+      "ja": "受け流しすると、自身の真気を12ポイント回復、発動間隔10秒",
+      "ko": "받아치기 성공 시 자신의 진기 12pt를 회복하며, 10초마다 한 번만 발동한다.",
+      "pt": "Recupera 12 de Qi após uma deflexão bem-sucedida. Intervalo de gatilho de 10 segundos.",
+      "ru": "Восстанавливает 12 Ци при успешном отражении. Интервал срабатывания: 10 сек.",
+      "th": "เมื่อปลดปล่อยพลังสำเร็จ ฟื้นฟูพลังลมปราณของตนเอง 12 จุด ช่วงเวลากระตุ้น 10 วินาที",
+      "vi": "Khi Giải thế thành công, bản thân phục hồi 12 điểm Chân khí, thời gian kích hoạt cách nhau 10 giây.",
+      "zh-Hans": "卸势成功时，使自身恢复12点真气，触发间隔10秒。",
+      "zh-Hant": "卸勢成功時，使自身恢復12點真氣，觸發間隔10秒。"
+    },
+    "pool": 2212,
+    "passiveSkill": 22160402,
+    "reference": "11134669655998000688"
+  },
+  "321202": {
+    "tags": [
+      "bracer"
+    ],
+    "description": "Increase Qi damage dealt by 25% upon a successful deflection.",
+    "translations": {
+      "de": "Erhöht den verursachten Qi-Schaden bei einer erfolgreichen Abwehr um 25 %.",
+      "en": "Increase Qi damage dealt by 25% upon a successful deflection.",
+      "es": "Aumenta el Daño de Qi infligido en un 25% tras un desvío exitoso.",
+      "fr": "Augmente les dégâts de Qi infligés de 25 % lors d'une déviation réussie.",
+      "ja": "受け流しすると、与える真気ダメージ+25%",
+      "ko": "받아치기 성공 시 입히는 진기 피해가 25% 증가한다.",
+      "pt": "Aumenta o Dano de Qi causado em 25% após uma deflexão bem-sucedida.",
+      "ru": "Увеличивает наносимый урон Ци на 25% при успешном отражении.",
+      "th": "เมื่อปลดปล่อยพลังสำเร็จ ความเสียหายพลังลมปราณที่สร้างจะเพิ่มขึ้น 25%",
+      "vi": "Khi Giải thế thành công, Sát thương Chân khí gây ra tăng 25%.",
+      "zh-Hans": "卸势成功时，造成的真气伤害增加25%。",
+      "zh-Hant": "卸勢成功時，造成的真氣傷害增加25%。"
+    },
+    "pool": 2212,
+    "passiveSkill": 22160403,
+    "reference": "5978787939751605847"
+  },
+  "321203": {
+    "tags": [
+      "bracer"
+    ],
+    "description": "Upon a successful deflection, recover 8 Vitality and increase Mystic Skill damage by 12% for 5 seconds. 5-second trigger interval.",
+    "translations": {
+      "de": "Nach einer erfolgreichen Abwehr werden 8 Vitalität wiederhergestellt und der Mystische Fertigkeit - Schaden für 5 Sekunden um 12 % erhöht. Auslöseintervall von 5 Sekunden.",
+      "en": "Upon a successful deflection, recover 8 Vitality and increase Mystic Skill damage by 12% for 5 seconds. 5-second trigger interval.",
+      "es": "Tras un desvío exitoso, recupera 8 de Vitalidad y aumenta el Daño de Habilidad Mística en un 12% durante 5 segundos. Intervalo de activación de 5 segundos.",
+      "fr": "Lors d'une déviation réussie, récupérer 8 Vitalité et augmenter les Dégâts de Compétence Mystique de 12% pendant 5 secondes. Intervalle de déclencheur de 5 secondes.",
+      "ja": "受け流しすると、追加で精気を8ポイント回復、自身はその後5秒間は奇術によるダメージ+12%、発動間隔5秒",
+      "ko": "받아치기 성공 시 추가로 원기 8pt를 회복하며, 이후 5초간 비결로 입히는 피해가 12% 증가한다. 5초마다 한 번만 발동한다.",
+      "pt": "Após uma deflexão bem-sucedida, recupera 8 de Vitalidade e aumenta o Dano de Habilidade Mística em 12% por 5 segundos. Intervalo de gatilho de 5 segundos.",
+      "ru": "При успешном отражении восстанавливает 8 жизненной силы и увеличивает урон мистического навыка на 12% на 5 сек. Интервал срабатывания: 5 сек.",
+      "th": "เมื่อปลดปล่อยพลังสำเร็จ จะฟื้นฟูพลังวิญญาณเพิ่มเติม 8 จุด และทำให้ความเสียหายจากศาสตร์ลึกลับของตนเองเพิ่มขึ้น 12% ภายใน 5 วินาทีถัดไป ช่วงเวลากระตุ้น 5 วินาที",
+      "vi": "Khi giải thế thành công, hồi phục thêm 8 điểm tinh nguyên, đồng thời trong 5 giây tiếp theo sát thương kỳ thuật gây ra tăng 12%, thời gian kích hoạt giãn cách 5 giây.",
+      "zh-Hans": "卸势成功时，额外恢复8点精元，并使自身接下来5秒内奇术造成伤害增加12%，触发间隔5秒。",
+      "zh-Hant": "卸勢成功時，額外恢復8點精元，並使自身接下來5秒內奇術造成傷害增加12%，觸發間隔5秒。"
+    },
+    "pool": 2212,
+    "passiveSkill": 22160404,
+    "reference": "5333311792197540793"
+  },
+  "321204": {
+    "tags": [
+      "bracer"
+    ],
+    "description": "Recover 16 Qi upon a successful deflection. 10-second trigger interval.",
+    "translations": {
+      "de": "Stellt nach einer erfolgreichen Abwehr 16 Qi wieder her. Auslöseintervall von 10 Sekunden.",
+      "en": "Recover 16 Qi upon a successful deflection. 10-second trigger interval.",
+      "es": "Recupera 16 de Qi tras un desvío exitoso. Intervalo de activación de 10 segundos.",
+      "fr": "Récupérer 16 Qi lors d'une déviation réussie. Intervalle de déclencheur de 10 secondes.",
+      "ja": "受け流しすると、自身の真気を16ポイント回復、発動間隔10秒",
+      "ko": "받아치기 성공 시 자신의 진기 16pt를 회복하며, 10초마다 한 번만 발동한다.",
+      "pt": "Recupera 16 de Qi após uma deflexão bem-sucedida. Intervalo de gatilho de 10 segundos.",
+      "ru": "Восстанавливает 16 Ци при успешном отражении. Интервал срабатывания: 10 сек.",
+      "th": "เมื่อปลดปล่อยพลังสำเร็จ จะฟื้นฟูพลังลมปราณ 16 จุดให้ตนเอง ช่วงเวลากระตุ้น 10 วินาที",
+      "vi": "Khi giải thế thành công, bản thân phục hồi 16 điểm chân khí, thời gian kích hoạt giãn cách 10 giây.",
+      "zh-Hans": "卸势成功时，使自身恢复16点真气，触发间隔10秒。",
+      "zh-Hant": "卸勢成功時，使自身恢復16點真氣，觸發間隔10秒。"
+    },
+    "pool": 2212,
+    "passiveSkill": 22160405,
+    "reference": "232127736284763574"
+  },
+  "321205": {
+    "tags": [
+      "bracer"
+    ],
+    "description": "Consecutive Deflections (with intervals no longer than 1.5 seconds) increases Qi damage dealt by 25%/30%/35%/40% (max 40%).",
+    "translations": {
+      "de": "Aufeinanderfolgende Ablenkungen (mit Intervallen von nicht mehr als 1.5 Sekunden) erhöhen den verursachten Qi-Schaden um 25 %/30 %/35 %/40 % (max. 40 %).",
+      "en": "Consecutive Deflections (with intervals no longer than 1.5 seconds) increases Qi damage dealt by 25%/30%/35%/40% (max 40%).",
+      "es": "Los desvíos consecutivos (con intervalos no mayores a 1.5 segundos) aumentan el Daño de Qi infligido en un 25%/30%/35%/40% (máx. 40%).",
+      "fr": "Les déviations consécutives (avec des intervalles ne dépassant pas 1.5 secondes) augmentent les Dégâts de Qi infligés de 25 %/30 %/35 %/40 % (max 40 %).",
+      "ja": "連続受け流し成功時（1.5秒間隔以内）、真気ダメージが段階的に増加（25%/30%/35%/40%）、最大+40%",
+      "ko": "연속 받아치기 성공(간격 1.5초 이하) 시 주는 진기 피해가 (25%/30%/35%/40%) 점차 증가하며 최대 40%까지 증가한다.",
+      "pt": "Deflexões consecutivas (com intervalos não superiores a 1.5 segundos) aumentam o Dano de Qi causado em 25%/30%/35%/40% (máx. 40%).",
+      "ru": "Последовательные отражения (с интервалами не более 1.5 сек.) увеличивают наносимый урон Ци на 25%/30%/35%/40% (макс. 40%).",
+      "th": "เมื่อปลดปล่อยพลังต่อเนื่องสำเร็จ (ห่างกันไม่เกิน 1.5 วินาที) ความเสียหายพลังลมปราณที่สร้างจะเพิ่มขึ้นในแต่ละครั้ง (25%/30%/35%/40%) สูงสุด 40%",
+      "vi": "Khi liên tục giải thế thành công (giãn cách không quá 1.5 giây), sát thương chân khí gây ra tăng dần theo từng lần (25%/30%/35%/40%), tối đa 40%.",
+      "zh-Hans": "连续卸势成功（间隔不超过1.5秒）时，造成的真气伤害逐次增加（25%/30%/35%/40%），最高40%。",
+      "zh-Hant": "連續卸勢成功（間隔不超過1.5秒）時，造成的真氣傷害逐次增加（25%/30%/35%/40%），最高40%。"
+    },
+    "pool": 2212,
+    "passiveSkill": 22160406,
+    "reference": "6981616953622189740"
+  }
+}
