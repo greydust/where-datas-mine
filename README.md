@@ -11,6 +11,6 @@ Choose Global or CN in the upper left. Global opens at gear tier 100, Solo Level
 | [Items](data/items.json) and [sets](data/item-sets.json) | 91, 96, 100      | [91, 96, 100, 105, 110, 115](data/cn-items.json) and [sets](data/cn-item-sets.json) |
 | [Inner Ways](data/inner-way.json)                        | BT 16–19         | [BT 16–25](data/cn-inner-way.json)                                                  |
 | [Martial Arts](data/martial-arts.json)                   | 13–15            | [13–21](data/cn-martial-arts.json)                                                  |
-| [Oddities](data/oddities.json)                           | Through Qingzhou | [Through Jiangnan](data/cn-oddities.json)                                           |
+| [Oddities](data/oddities.json)                           | Through Jiangnan | [Through Jiangnan](data/cn-oddities.json)                                           |
 
 Created by **greydust**. Unaffiliated with the game publisher.
