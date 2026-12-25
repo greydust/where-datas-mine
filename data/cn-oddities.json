@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 2,
+  "kind": "wwm-oddities",
+  "rows": [
+    {
+      "map": "Qinghe",
+      "hp": 1500,
+      "minAttack": 8,
+      "maxAttack": 16,
+      "defense": 12,
+      "endurance": 20,
+      "vitality": 30
+    },
+    {
+      "map": "Kaifeng",
+      "hp": 2400,
+      "minAttack": 16,
+      "maxAttack": 24,
+      "defense": 16,
+      "endurance": 10,
+      "vitality": 30
+    },
+    {
+      "map": "Hexi",
+      "hp": 1200,
+      "minAttack": 8,
+      "maxAttack": 16,
+      "defense": 10,
+      "endurance": 10,
+      "vitality": 30
+    },
+    {
+      "map": "Hidden Mountain",
+      "hp": 1350,
+      "minAttack": 8,
+      "maxAttack": 16,
+      "defense": 8,
+      "endurance": 10,
+      "vitality": 30
+    },
+    {
+      "map": "Kaifeng Palace",
+      "hp": 100,
+      "minAttack": 4,
+      "maxAttack": 8,
+      "defense": 4,
+      "endurance": 10,
+      "vitality": 20
+    },
+    {
+      "map": "Qingzhou",
+      "hp": 100,
+      "minAttack": 4,
+      "maxAttack": 8,
+      "defense": 4,
+      "endurance": 10,
+      "vitality": 20
+    },
+    {
+      "map": "Jiangnan",
+      "hp": 3300,
+      "minAttack": 48,
+      "maxAttack": 72,
+      "defense": 54,
+      "endurance": 15,
+      "vitality": 20
+    }
+  ]
+}
